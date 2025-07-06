@@ -18,7 +18,7 @@ const ApplyButton = ({ HelpData }) => {
 
     const HandleApply = async () => {
         try {
-            const response = await axios.post("http://localhost:3200/help-provider/create", HelpApply);
+            const response = await axios.post("https://server-easy-solution-2.onrender.com/help-provider/create", HelpApply);
             if (response.status === 201) {
                 toast.success("Apply Successful");
             }

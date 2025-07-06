@@ -30,7 +30,7 @@ const OtpModal = ({ isOpen, onClose, onVerify, data }) => {
     e.preventDefault();
     try {
       const otpValue = otp.join("");
-      const response = await axios.post("http://localhost:3200/customer/verify", { email: data.email, otp: otpValue });
+      const response = await axios.post("https://server-easy-solution-2.onrender.com/customer/verify", { email: data.email, otp: otpValue });
       if (response.status === 200) {
         dispatch(login({ token: response?.data?.token }));
         dispatch(setUser(response?.data?.user));

@@ -1,6 +1,5 @@
 import { FaMapMarkerAlt, FaCalendarAlt, FaEdit, FaCheckCircle, FaTags } from "react-icons/fa";
 import { Link, useNavigate } from "react-router-dom";
-import ApplyButton from "./ApplyButton";
 
 function HelpCardComp({ help }) {
     const navigate = useNavigate();
@@ -11,7 +10,7 @@ function HelpCardComp({ help }) {
         <div className="flex flex-col sm:flex-row items-center border border-green-700 rounded-lg p-6 mb-6 transition-all hover:bg-gray-100 hover:shadow-md">
             {/* Help Image */}
             <div className="w-28 h-28 rounded-xl overflow-hidden border-2 border-gray-400">
-                <img src={`http://localhost:3200/${help.gallery[0]}`} alt="Help Request" className="w-full h-full object-cover" />
+                <img src={`https://server-easy-solution-2.onrender.com/${help.gallery[0]}`} alt="Help Request" className="w-full h-full object-cover" />
             </div>
 
             {/* Help Details */}

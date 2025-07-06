@@ -16,7 +16,7 @@ function CreateHelp() {
 
   const FetchData = async () => {
     try {
-      const response = await axios.get(`http://localhost:3200/help/find-help/${id}`);
+      const response = await axios.get(`https://server-easy-solution-2.onrender.com/help/find-help/${id}`);
       console.log("Fetch Data", response.data);
 
       if (response.status === 200) {

@@ -30,7 +30,7 @@ const SideBarComp = ({ children }) => {
         {/* User Profile */}
         <div className="mb-6 flex flex-col items-center">
           <img
-            src={`http://localhost:3200/uploads/${user?.image}`}
+            src={`https://server-easy-solution-2.onrender.com/uploads/${user?.image}`}
             alt="User Profile"
             className="w-20 h-20 rounded-full border-2 border-white"
           />

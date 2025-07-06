@@ -53,7 +53,7 @@ const ContactUs = () => {
 
     try {
       setLoading(true);
-      const response = await axios.post("http://localhost:3200/contact/create", contactData);
+      const response = await axios.post("https://server-easy-solution-2.onrender.com/contact/create", contactData);
 
       if (response.status === 201) {
         toast.success("Message sent successfully!");

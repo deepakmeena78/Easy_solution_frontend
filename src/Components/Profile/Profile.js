@@ -58,7 +58,7 @@ const Profile = () => {
       formData.append("image", userProfile.image);
 
       const response = await axios.post(
-        `http://localhost:3200/customer/update-profile/${user?._id}`,
+        `https://server-easy-solution-2.onrender.com/customer/update-profile/${user?._id}`,
         formData
       );
 
@@ -94,7 +94,7 @@ const Profile = () => {
                 userProfile?.image instanceof File
                   ? URL.createObjectURL(userProfile?.image)
                   : userProfile?.image
-                    ? `http://localhost:3200/uploads/${userProfile?.image}`
+                    ? `https://server-easy-solution-2.onrender.com/uploads/${userProfile?.image}`
                     : "/images/noimage.png"
               }
               alt="Profile"

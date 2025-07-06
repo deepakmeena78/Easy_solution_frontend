@@ -8,7 +8,7 @@ const ChatBox = () => {
 
   useEffect(() => {
     if (!socket.current) {
-      socket.current = io("http://localhost:3200", { 
+      socket.current = io("https://server-easy-solution-2.onrender.com", { 
         transports: ["websocket", "polling"],
         reconnectionAttempts: 5,
         reconnectionDelay: 2000,

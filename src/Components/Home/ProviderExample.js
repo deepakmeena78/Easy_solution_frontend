@@ -12,7 +12,7 @@ const ProviderExample = () => {
   useEffect(() => {
     const fetchProviders = async () => {
       try {
-        const response = await axios.get("http://localhost:3200/customer/get-customer");
+        const response = await axios.get("https://server-easy-solution-2.onrender.com/customer/get-customer");
         console.log("Server Response:", response.data);
 
         if (response.data) {
@@ -45,7 +45,7 @@ const ProviderExample = () => {
             <div className="flex flex-col items-center pb-10">
               <img
                 className="w-24 h-24 mb-3 rounded-full shadow-lg"
-                src={`http://localhost:3200/uploads/${helpdata?.image}`}
+                src={`https://server-easy-solution-2.onrender.com/uploads/${helpdata?.image}`}
                 alt={helpdata.name}
               />
               <h5 className="mb-1 text-xl font-medium text-gray-900">

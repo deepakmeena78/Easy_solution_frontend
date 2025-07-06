@@ -17,7 +17,7 @@ const HelpImage = ({ HelpData }) => {
             {/* Large Image Display */}
             <div className="relative w-full max-w-xl h-64 overflow-hidden rounded-lg shadow-md shadow-black/30 bg-[var(--light-blue)]">
                 <img
-                    src={`http://localhost:3200/${selectedImage ? selectedImage : image[0]}`} // Adjust backend URL
+                    src={`https://server-easy-solution-2.onrender.com/${selectedImage ? selectedImage : image[0]}`} // Adjust backend URL
                     alt="Selected Help"
                     className="rounded-lg w-full h-64 object-cover"
                 />
@@ -32,7 +32,7 @@ const HelpImage = ({ HelpData }) => {
                         onClick={() => handleImageClick(img)}
                     >
                         <img
-                            src={`http://localhost:3200/${img}`} // Ensure correct path
+                            src={`https://server-easy-solution-2.onrender.com/${img}`} // Ensure correct path
                             alt="Help Thumbnail"
                             className="rounded-lg w-full h-full object-cover"
                         />

@@ -18,7 +18,7 @@ export default function SearchBar() {
       setResults([]);
     } else if (value.trim().length > 2) {
       const response = await axios.get(
-        `http://localhost:3200/dashboard/global-search?search=${value}`
+        `https://server-easy-solution-2.onrender.com/dashboard/global-search?search=${value}`
       );
       console.log("Server Response:", response);
 

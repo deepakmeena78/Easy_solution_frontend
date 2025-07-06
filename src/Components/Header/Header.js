@@ -20,7 +20,7 @@ const Header = () => {
 
       if (!userId) { return }
       const response = await axios.get(
-        `http://localhost:3200/customer/show/${userId}`
+        `https://server-easy-solution-2.onrender.com/customer/show/${userId}`
       );
 
       console.log('===================response====|||', response);

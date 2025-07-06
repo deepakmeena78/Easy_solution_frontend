@@ -16,7 +16,7 @@ const HelpInfo = ({ HelpData }) => {
 
     const Apply = async () => {
         try {
-            const response = await axios.post("http://localhost:3200/help-provider/apply", HelpApply);
+            const response = await axios.post("https://server-easy-solution-2.onrender.com/help-provider/apply", HelpApply);
             if (response.status === 201) {
             }
         } catch (error) {

@@ -26,7 +26,7 @@ const AllHelps = () => {
   }, [searchParams]);
 
   const fetchHelp = async () => {
-    let url = `http://localhost:3200/help/get-help`;
+    let url = `https://server-easy-solution-2.onrender.com/help/get-help`;
     const params = new URLSearchParams();
 
     if (pincode) params.append("pincode", pincode);

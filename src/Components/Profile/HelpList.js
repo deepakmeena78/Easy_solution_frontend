@@ -18,7 +18,7 @@ function HelpList() {
             if (!userId) return; // Ensure userId exists before fetching
 
             try {
-                const response = await axios.get(`http://localhost:3200/help/get-seekerhelp/${userId}`);
+                const response = await axios.get(`https://server-easy-solution-2.onrender.com/help/get-seekerhelp/${userId}`);
                 console.log("Server Response:", response.data);
 
                 if (response.status === 200) {

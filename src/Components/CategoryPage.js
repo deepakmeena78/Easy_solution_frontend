@@ -17,7 +17,7 @@ const CategoryPage = () => {
     const fetchCategories = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:3200/category/category-get"
+          "https://server-easy-solution-2.onrender.com/category/category-get"
         );
         console.log("Server Response:", response.data);
 

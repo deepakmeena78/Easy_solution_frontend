@@ -80,7 +80,7 @@ const SignUp = () => {
     }
 
     try {
-      const response = await axios.post("http://localhost:3200/customer/sign-up", formData);
+      const response = await axios.post("https://server-easy-solution-2.onrender.com/customer/sign-up", formData);
       if (response.status === 200) {
         setIsModalOpen(true)
         toast.success("Verify Your Email");
