@@ -3,7 +3,6 @@ import Header from "./Components/Header/Header";
 import Footer from "./Components/Home/Footer";
 import Routing from "./Components/Routing";
 import "./index.css";
-import { useDispatch, useSelector } from "react-redux";
 
 function App() { 
 
