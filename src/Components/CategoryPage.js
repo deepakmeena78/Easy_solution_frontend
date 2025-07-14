@@ -23,7 +23,7 @@ const CategoryPage = () => {
 
         if (response.status === 200) {
           setCategories(response.data.result || []); // Ensure result exists
-        }
+        } 
       } catch (error) {
         console.error("Error:", error);
       } finally {
